@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+@import "tailwindcss";
+body{
+}
+.primaryBlueFont{
+    color: #039ddb;
+}
+.primaryBlueBg{
+    background-color: #039ddb;
+}
+.menuBase {
+    position: fixed;
+    left: 0;
+    transform: translateX(-100%); /* important default */
+    transition: transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.menuListOpen {
+    transform: translateX(0);
+}
+.heroBigQuote{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.aboutHeader{
+background: #dedcdc;
+background: linear-gradient(90deg, rgba(222, 220, 220, 1) 0%, rgba(119, 199, 217, 1) 10%, rgba(3, 157, 219, 1) 88%, rgba(222, 220, 220, 1) 100%);
+}
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+      .navigationH{
+        display: none;
+    }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 600px) {
+      .navigationH{
+        display: none;
+    }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+   
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+     .navigationH{
+        display: block;
+    }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+      
+}
